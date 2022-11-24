@@ -1,6 +1,8 @@
 背景知识  
 * [ANSYS Flurnt 湍流模型及适用范围](ANSYS-Fluent-湍流模型及适用范围)
     * 湍流模型概述
+    * 湍流普朗特数
+    * 壁面函数
     * [Standard k-ε 模型]()
     * [RNG k-ε 模型]()
     * [SST k-ω 模型]()  
